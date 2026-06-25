@@ -1,0 +1,7 @@
+.learnings/
+*.ppt
+*.pptx
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
