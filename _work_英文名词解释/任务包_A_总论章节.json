@@ -1,0 +1,317 @@
+{
+  "scope": "A_总论章节",
+  "chapters": [
+    "局部血液循环障碍",
+    "损伤的修复",
+    "炎症",
+    "细胞和组织的适应与损伤",
+    "肿瘤"
+  ],
+  "terms": [
+    {
+      "id": "01-01",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "adaptation",
+      "chinese": "适应",
+      "source_docx_paragraph": 5,
+      "source_docx_text": "*adaptation 适应",
+      "note": ""
+    },
+    {
+      "id": "01-02",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "atrophy",
+      "chinese": "萎缩",
+      "source_docx_paragraph": 6,
+      "source_docx_text": "*atrophy 萎缩",
+      "note": ""
+    },
+    {
+      "id": "01-03",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "hypertrophy",
+      "chinese": "肥大",
+      "source_docx_paragraph": 21,
+      "source_docx_text": "*hypertrophy 肥大",
+      "note": ""
+    },
+    {
+      "id": "01-04",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "metaplasia",
+      "chinese": "化生",
+      "source_docx_paragraph": 22,
+      "source_docx_text": "*metaplasia 化生",
+      "note": ""
+    },
+    {
+      "id": "01-05",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "coagulative necrosis",
+      "chinese": "凝固性坏死",
+      "source_docx_paragraph": 7,
+      "source_docx_text": "*coagulative necrosis 凝固性坏死",
+      "note": ""
+    },
+    {
+      "id": "01-06",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "liquefactive necrosis",
+      "chinese": "液化性坏死",
+      "source_docx_paragraph": 8,
+      "source_docx_text": "*liquefactive necrosis 液化性坏死",
+      "note": ""
+    },
+    {
+      "id": "01-07",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "caseous necrosis",
+      "chinese": "干酪样坏死",
+      "source_docx_paragraph": 23,
+      "source_docx_text": "*caseous necrosis 干酪样坏死",
+      "note": ""
+    },
+    {
+      "id": "01-08",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "gangrene",
+      "chinese": "坏疽",
+      "source_docx_paragraph": 24,
+      "source_docx_text": "* gangrene 坏疽",
+      "note": ""
+    },
+    {
+      "id": "02-01",
+      "chapter": "损伤的修复",
+      "english": "regeneration",
+      "chinese": "再生",
+      "source_docx_paragraph": 11,
+      "source_docx_text": "*regeneration 再生",
+      "note": ""
+    },
+    {
+      "id": "02-02",
+      "chapter": "损伤的修复",
+      "english": "granulation tissue",
+      "chinese": "肉芽组织",
+      "source_docx_paragraph": 12,
+      "source_docx_text": "*granulation tissue 肉芽组织",
+      "note": ""
+    },
+    {
+      "id": "03-01",
+      "chapter": "局部血液循环障碍",
+      "english": "embolus",
+      "chinese": "栓子",
+      "source_docx_paragraph": 15,
+      "source_docx_text": "*embolus 栓子",
+      "note": ""
+    },
+    {
+      "id": "03-02",
+      "chapter": "局部血液循环障碍",
+      "english": "embolism",
+      "chinese": "栓塞",
+      "source_docx_paragraph": 35,
+      "source_docx_text": "*embolism 栓塞",
+      "note": ""
+    },
+    {
+      "id": "03-03",
+      "chapter": "局部血液循环障碍",
+      "english": "thromboembolism",
+      "chinese": "血栓栓塞",
+      "source_docx_paragraph": 36,
+      "source_docx_text": "*thromboembolism 血栓栓塞",
+      "note": ""
+    },
+    {
+      "id": "03-04",
+      "chapter": "局部血液循环障碍",
+      "english": "infarction",
+      "chinese": "梗死",
+      "source_docx_paragraph": 16,
+      "source_docx_text": "*infarction 梗死",
+      "note": ""
+    },
+    {
+      "id": "03-05",
+      "chapter": "局部血液循环障碍",
+      "english": "anemic infarction",
+      "chinese": "贫血性梗死",
+      "source_docx_paragraph": 17,
+      "source_docx_text": "*anemic infarction 贫血性梗死",
+      "note": ""
+    },
+    {
+      "id": "03-06",
+      "chapter": "局部血液循环障碍",
+      "english": "hemorrhagic infarction",
+      "chinese": "出血性梗死",
+      "source_docx_paragraph": 18,
+      "source_docx_text": "*hemorrhagic infarction 出血性梗死",
+      "note": ""
+    },
+    {
+      "id": "04-01",
+      "chapter": "炎症",
+      "english": "inflammation",
+      "chinese": "炎症",
+      "source_docx_paragraph": 43,
+      "source_docx_text": "*inflammation 炎症",
+      "note": ""
+    },
+    {
+      "id": "04-02",
+      "chapter": "炎症",
+      "english": "alteration",
+      "chinese": "变质",
+      "source_docx_paragraph": 51,
+      "source_docx_text": "*alteration 变质",
+      "note": ""
+    },
+    {
+      "id": "04-03",
+      "chapter": "炎症",
+      "english": "chemotactic agent",
+      "chinese": "趋化因子",
+      "source_docx_paragraph": 44,
+      "source_docx_text": "*chemotactic agent 趋化因子",
+      "note": ""
+    },
+    {
+      "id": "04-04",
+      "chapter": "炎症",
+      "english": "inflammation mediator",
+      "chinese": "炎症介质",
+      "source_docx_paragraph": 52,
+      "source_docx_text": "*inflammation mediator 炎症介质",
+      "note": ""
+    },
+    {
+      "id": "04-05",
+      "chapter": "炎症",
+      "english": "serous inflammation",
+      "chinese": "浆液性炎",
+      "source_docx_paragraph": 53,
+      "source_docx_text": "*serous inflammation 浆液性炎",
+      "note": ""
+    },
+    {
+      "id": "04-06",
+      "chapter": "炎症",
+      "english": "fibrinous inflammation",
+      "chinese": "纤维蛋白性炎",
+      "source_docx_paragraph": 45,
+      "source_docx_text": "*fibrinous inflammation 纤维蛋白性炎",
+      "note": ""
+    },
+    {
+      "id": "04-07",
+      "chapter": "炎症",
+      "english": "granulomatous inflammation",
+      "chinese": "肉芽肿性炎",
+      "source_docx_paragraph": 46,
+      "source_docx_text": "*granulomatous inflammation 肉芽肿性炎",
+      "note": ""
+    },
+    {
+      "id": "04-08",
+      "chapter": "炎症",
+      "english": "abscess",
+      "chinese": "脓肿",
+      "source_docx_paragraph": 47,
+      "source_docx_text": "*abcess 脓肿",
+      "note": "原文拼作 abcess，按医学英语常用拼写更正为 abscess"
+    },
+    {
+      "id": "04-09",
+      "chapter": "炎症",
+      "english": "phlegmonous inflammation",
+      "chinese": "蜂窝织炎",
+      "source_docx_paragraph": 48,
+      "source_docx_text": "*phlegmonous inflammation 蜂窝织炎",
+      "note": ""
+    },
+    {
+      "id": "04-10",
+      "chapter": "炎症",
+      "english": "pseudomembranous inflammation",
+      "chinese": "假膜性炎",
+      "source_docx_paragraph": 119,
+      "source_docx_text": "*pseudomembranous inflammation 假膜性炎",
+      "note": ""
+    },
+    {
+      "id": "05-01",
+      "chapter": "肿瘤",
+      "english": "neoplasm",
+      "chinese": "肿瘤",
+      "source_docx_paragraph": 62,
+      "source_docx_text": "*neoplasm 肿瘤",
+      "note": ""
+    },
+    {
+      "id": "05-02",
+      "chapter": "肿瘤",
+      "english": "atypia",
+      "chinese": "异型性",
+      "source_docx_paragraph": 63,
+      "source_docx_text": "*atypia 异型性",
+      "note": ""
+    },
+    {
+      "id": "05-03",
+      "chapter": "肿瘤",
+      "english": "differentiation",
+      "chinese": "肿瘤的分化",
+      "source_docx_paragraph": 67,
+      "source_docx_text": "*differentiation 肿瘤的分化",
+      "note": ""
+    },
+    {
+      "id": "05-04",
+      "chapter": "肿瘤",
+      "english": "invasion",
+      "chinese": "侵袭",
+      "source_docx_paragraph": 64,
+      "source_docx_text": "*invasion 侵袭",
+      "note": ""
+    },
+    {
+      "id": "05-05",
+      "chapter": "肿瘤",
+      "english": "metastasis",
+      "chinese": "转移",
+      "source_docx_paragraph": 68,
+      "source_docx_text": "*metastasis 转移",
+      "note": ""
+    },
+    {
+      "id": "05-06",
+      "chapter": "肿瘤",
+      "english": "precancerous lesion",
+      "chinese": "癌前病变",
+      "source_docx_paragraph": 69,
+      "source_docx_text": "*precancerous lesion 癌前病变 *carcinoma in situ 原位癌",
+      "note": ""
+    },
+    {
+      "id": "05-07",
+      "chapter": "肿瘤",
+      "english": "carcinoma in situ",
+      "chinese": "原位癌",
+      "source_docx_paragraph": 69,
+      "source_docx_text": "*precancerous lesion 癌前病变 *carcinoma in situ 原位癌",
+      "note": ""
+    }
+  ],
+  "required_sources": [
+    "E:\\病理学\\期末复习包_20260620\\00_资料提取\\slides_text.json",
+    "E:\\病理学\\期末复习包_20260620\\00_资料提取\\slides_text_summary.txt",
+    "E:\\病理学\\期末复习包_20260620\\01_分章节讲义",
+    "E:\\病理学\\期末复习包_20260620\\04_强化讲义",
+    "E:\\病理学\\期末复习包_20260620\\06_抢分复习包\\02_名词解释必背清单.md"
+  ],
+  "output_file": "E:\\病理学\\_work_英文名词解释\\生成草稿_A_总论章节.md"
+}

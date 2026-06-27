@@ -1,0 +1,967 @@
+{
+  "created_at": "2026-06-27T16:25:00+08:00",
+  "source_docx": "C:\\Users\\Administrator\\Downloads\\病理学部分中英文专业词汇-48学时-格式转换.docx",
+  "extraction_note": "DOCX contains paragraph-based vocabulary entries; some visual-column terms are assigned by term meaning and source paragraph index is retained.",
+  "paragraphs": [
+    {
+      "paragraph_index": 0,
+      "text": "病理学部分中英文专业词汇",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 4,
+      "text": "细胞和组织的适应与损伤",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 5,
+      "text": "*adaptation 适应",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 6,
+      "text": "*atrophy 萎缩",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 7,
+      "text": "*coagulative necrosis 凝固性坏死",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 8,
+      "text": "*liquefactive necrosis 液化性坏死",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 10,
+      "text": "损伤的修复",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 11,
+      "text": "*regeneration 再生",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 12,
+      "text": "*granulation tissue 肉芽组织",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 14,
+      "text": "局部血液循环障碍",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 15,
+      "text": "*embolus 栓子",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 16,
+      "text": "*infarction 梗死",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 17,
+      "text": "*anemic infarction 贫血性梗死",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 18,
+      "text": "*hemorrhagic infarction 出血性梗死",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 21,
+      "text": "*hypertrophy 肥大",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 22,
+      "text": "*metaplasia 化生",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 23,
+      "text": "*caseous necrosis 干酪样坏死",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 24,
+      "text": "* gangrene 坏疽",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 35,
+      "text": "*embolism 栓塞",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 36,
+      "text": "*thromboembolism 血栓栓塞",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 42,
+      "text": "炎症",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 43,
+      "text": "*inflammation 炎症",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 44,
+      "text": "*chemotactic agent 趋化因子",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 45,
+      "text": "*fibrinous inflammation 纤维蛋白性炎",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 46,
+      "text": "*granulomatous inflammation 肉芽肿性炎",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 47,
+      "text": "*abcess 脓肿",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 48,
+      "text": "*phlegmonous inflammation 蜂窝织炎",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 51,
+      "text": "*alteration 变质",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 52,
+      "text": "*inflammation mediator 炎症介质",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 53,
+      "text": "*serous inflammation 浆液性炎",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 61,
+      "text": "肿瘤",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 62,
+      "text": "*neoplasm 肿瘤",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 63,
+      "text": "*atypia 异型性",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 64,
+      "text": "*invasion 侵袭",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 67,
+      "text": "*differentiation 肿瘤的分化",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 68,
+      "text": "*metastasis 转移",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 69,
+      "text": "*precancerous lesion 癌前病变 *carcinoma in situ 原位癌",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 74,
+      "text": "心血管系统疾病",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 75,
+      "text": "*atherosclerosis 动脉粥样硬化",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 76,
+      "text": "*Aschoff body 阿少夫小体",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 78,
+      "text": "呼吸系统疾病",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 79,
+      "text": "*pulmonary carnification 肺肉质变",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 80,
+      "text": "*tuberculoma 结核球",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 82,
+      "text": "消化系统疾病",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 85,
+      "text": "*cor villosum 绒毛心",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 86,
+      "text": "*myocardial infarction 心肌梗死",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 92,
+      "text": "*Primary complex 原发复合征",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 96,
+      "text": "*peptic ulcer消化性溃疡",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 97,
+      "text": "*spotty necrosis 点状坏死",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 98,
+      "text": "*bridging necrosis 桥接坏死",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 99,
+      "text": "*liver cirrhosis 肝硬化",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 101,
+      "text": "*ballooning degeneration 气球样变",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 102,
+      "text": "*piecemeal necrosis 碎片状坏死",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 103,
+      "text": "*pseudolobule 假小叶",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 106,
+      "text": "泌尿系统疾病",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 107,
+      "text": "*acute nephritic syndrome 急性肾炎综合症",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 108,
+      "text": "*nephrotic syndrome 肾病综合症",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 109,
+      "text": "*chronic nephritic syndrome 慢性肾炎综合症",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 110,
+      "text": "*crescent 新月体",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 112,
+      "text": "神经系统疾病",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 113,
+      "text": "*satellitosis 卫星现象",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 114,
+      "text": "*neuronophagia 噬神经细胞现象",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 116,
+      "text": "感染性疾病",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 117,
+      "text": "*typhoid granuloma 伤寒肉芽肿/typhoid nodule 伤寒小结",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 118,
+      "text": "*pseudotubercle 假结核结节",
+      "style": "Body Text"
+    },
+    {
+      "paragraph_index": 119,
+      "text": "*pseudomembranous inflammation 假膜性炎",
+      "style": "Body Text"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": "细胞和组织的适应与损伤",
+      "source_paragraphs": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        21,
+        22,
+        23,
+        24
+      ],
+      "term_count": 8
+    },
+    {
+      "chapter": "损伤的修复",
+      "source_paragraphs": [
+        10,
+        11,
+        12
+      ],
+      "term_count": 2
+    },
+    {
+      "chapter": "局部血液循环障碍",
+      "source_paragraphs": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        35,
+        36
+      ],
+      "term_count": 6
+    },
+    {
+      "chapter": "炎症",
+      "source_paragraphs": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        51,
+        52,
+        53,
+        119
+      ],
+      "term_count": 10
+    },
+    {
+      "chapter": "肿瘤",
+      "source_paragraphs": [
+        61,
+        62,
+        63,
+        64,
+        67,
+        68,
+        69
+      ],
+      "term_count": 7
+    },
+    {
+      "chapter": "心血管系统疾病",
+      "source_paragraphs": [
+        74,
+        75,
+        76,
+        85,
+        86
+      ],
+      "term_count": 4
+    },
+    {
+      "chapter": "呼吸系统疾病",
+      "source_paragraphs": [
+        78,
+        79,
+        80,
+        92
+      ],
+      "term_count": 3
+    },
+    {
+      "chapter": "消化系统疾病",
+      "source_paragraphs": [
+        82,
+        96,
+        97,
+        98,
+        99,
+        101,
+        102,
+        103
+      ],
+      "term_count": 7
+    },
+    {
+      "chapter": "泌尿系统疾病",
+      "source_paragraphs": [
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "term_count": 4
+    },
+    {
+      "chapter": "神经系统疾病",
+      "source_paragraphs": [
+        112,
+        113,
+        114
+      ],
+      "term_count": 2
+    },
+    {
+      "chapter": "感染性疾病",
+      "source_paragraphs": [
+        116,
+        117,
+        118
+      ],
+      "term_count": 2
+    }
+  ],
+  "terms": [
+    {
+      "id": "01-01",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "adaptation",
+      "chinese": "适应",
+      "source_docx_paragraph": 5,
+      "source_docx_text": "*adaptation 适应",
+      "note": ""
+    },
+    {
+      "id": "01-02",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "atrophy",
+      "chinese": "萎缩",
+      "source_docx_paragraph": 6,
+      "source_docx_text": "*atrophy 萎缩",
+      "note": ""
+    },
+    {
+      "id": "01-03",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "hypertrophy",
+      "chinese": "肥大",
+      "source_docx_paragraph": 21,
+      "source_docx_text": "*hypertrophy 肥大",
+      "note": ""
+    },
+    {
+      "id": "01-04",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "metaplasia",
+      "chinese": "化生",
+      "source_docx_paragraph": 22,
+      "source_docx_text": "*metaplasia 化生",
+      "note": ""
+    },
+    {
+      "id": "01-05",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "coagulative necrosis",
+      "chinese": "凝固性坏死",
+      "source_docx_paragraph": 7,
+      "source_docx_text": "*coagulative necrosis 凝固性坏死",
+      "note": ""
+    },
+    {
+      "id": "01-06",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "liquefactive necrosis",
+      "chinese": "液化性坏死",
+      "source_docx_paragraph": 8,
+      "source_docx_text": "*liquefactive necrosis 液化性坏死",
+      "note": ""
+    },
+    {
+      "id": "01-07",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "caseous necrosis",
+      "chinese": "干酪样坏死",
+      "source_docx_paragraph": 23,
+      "source_docx_text": "*caseous necrosis 干酪样坏死",
+      "note": ""
+    },
+    {
+      "id": "01-08",
+      "chapter": "细胞和组织的适应与损伤",
+      "english": "gangrene",
+      "chinese": "坏疽",
+      "source_docx_paragraph": 24,
+      "source_docx_text": "* gangrene 坏疽",
+      "note": ""
+    },
+    {
+      "id": "02-01",
+      "chapter": "损伤的修复",
+      "english": "regeneration",
+      "chinese": "再生",
+      "source_docx_paragraph": 11,
+      "source_docx_text": "*regeneration 再生",
+      "note": ""
+    },
+    {
+      "id": "02-02",
+      "chapter": "损伤的修复",
+      "english": "granulation tissue",
+      "chinese": "肉芽组织",
+      "source_docx_paragraph": 12,
+      "source_docx_text": "*granulation tissue 肉芽组织",
+      "note": ""
+    },
+    {
+      "id": "03-01",
+      "chapter": "局部血液循环障碍",
+      "english": "embolus",
+      "chinese": "栓子",
+      "source_docx_paragraph": 15,
+      "source_docx_text": "*embolus 栓子",
+      "note": ""
+    },
+    {
+      "id": "03-02",
+      "chapter": "局部血液循环障碍",
+      "english": "embolism",
+      "chinese": "栓塞",
+      "source_docx_paragraph": 35,
+      "source_docx_text": "*embolism 栓塞",
+      "note": ""
+    },
+    {
+      "id": "03-03",
+      "chapter": "局部血液循环障碍",
+      "english": "thromboembolism",
+      "chinese": "血栓栓塞",
+      "source_docx_paragraph": 36,
+      "source_docx_text": "*thromboembolism 血栓栓塞",
+      "note": ""
+    },
+    {
+      "id": "03-04",
+      "chapter": "局部血液循环障碍",
+      "english": "infarction",
+      "chinese": "梗死",
+      "source_docx_paragraph": 16,
+      "source_docx_text": "*infarction 梗死",
+      "note": ""
+    },
+    {
+      "id": "03-05",
+      "chapter": "局部血液循环障碍",
+      "english": "anemic infarction",
+      "chinese": "贫血性梗死",
+      "source_docx_paragraph": 17,
+      "source_docx_text": "*anemic infarction 贫血性梗死",
+      "note": ""
+    },
+    {
+      "id": "03-06",
+      "chapter": "局部血液循环障碍",
+      "english": "hemorrhagic infarction",
+      "chinese": "出血性梗死",
+      "source_docx_paragraph": 18,
+      "source_docx_text": "*hemorrhagic infarction 出血性梗死",
+      "note": ""
+    },
+    {
+      "id": "04-01",
+      "chapter": "炎症",
+      "english": "inflammation",
+      "chinese": "炎症",
+      "source_docx_paragraph": 43,
+      "source_docx_text": "*inflammation 炎症",
+      "note": ""
+    },
+    {
+      "id": "04-02",
+      "chapter": "炎症",
+      "english": "alteration",
+      "chinese": "变质",
+      "source_docx_paragraph": 51,
+      "source_docx_text": "*alteration 变质",
+      "note": ""
+    },
+    {
+      "id": "04-03",
+      "chapter": "炎症",
+      "english": "chemotactic agent",
+      "chinese": "趋化因子",
+      "source_docx_paragraph": 44,
+      "source_docx_text": "*chemotactic agent 趋化因子",
+      "note": ""
+    },
+    {
+      "id": "04-04",
+      "chapter": "炎症",
+      "english": "inflammation mediator",
+      "chinese": "炎症介质",
+      "source_docx_paragraph": 52,
+      "source_docx_text": "*inflammation mediator 炎症介质",
+      "note": ""
+    },
+    {
+      "id": "04-05",
+      "chapter": "炎症",
+      "english": "serous inflammation",
+      "chinese": "浆液性炎",
+      "source_docx_paragraph": 53,
+      "source_docx_text": "*serous inflammation 浆液性炎",
+      "note": ""
+    },
+    {
+      "id": "04-06",
+      "chapter": "炎症",
+      "english": "fibrinous inflammation",
+      "chinese": "纤维蛋白性炎",
+      "source_docx_paragraph": 45,
+      "source_docx_text": "*fibrinous inflammation 纤维蛋白性炎",
+      "note": ""
+    },
+    {
+      "id": "04-07",
+      "chapter": "炎症",
+      "english": "granulomatous inflammation",
+      "chinese": "肉芽肿性炎",
+      "source_docx_paragraph": 46,
+      "source_docx_text": "*granulomatous inflammation 肉芽肿性炎",
+      "note": ""
+    },
+    {
+      "id": "04-08",
+      "chapter": "炎症",
+      "english": "abscess",
+      "chinese": "脓肿",
+      "source_docx_paragraph": 47,
+      "source_docx_text": "*abcess 脓肿",
+      "note": "原文拼作 abcess，按医学英语常用拼写更正为 abscess"
+    },
+    {
+      "id": "04-09",
+      "chapter": "炎症",
+      "english": "phlegmonous inflammation",
+      "chinese": "蜂窝织炎",
+      "source_docx_paragraph": 48,
+      "source_docx_text": "*phlegmonous inflammation 蜂窝织炎",
+      "note": ""
+    },
+    {
+      "id": "04-10",
+      "chapter": "炎症",
+      "english": "pseudomembranous inflammation",
+      "chinese": "假膜性炎",
+      "source_docx_paragraph": 119,
+      "source_docx_text": "*pseudomembranous inflammation 假膜性炎",
+      "note": ""
+    },
+    {
+      "id": "05-01",
+      "chapter": "肿瘤",
+      "english": "neoplasm",
+      "chinese": "肿瘤",
+      "source_docx_paragraph": 62,
+      "source_docx_text": "*neoplasm 肿瘤",
+      "note": ""
+    },
+    {
+      "id": "05-02",
+      "chapter": "肿瘤",
+      "english": "atypia",
+      "chinese": "异型性",
+      "source_docx_paragraph": 63,
+      "source_docx_text": "*atypia 异型性",
+      "note": ""
+    },
+    {
+      "id": "05-03",
+      "chapter": "肿瘤",
+      "english": "differentiation",
+      "chinese": "肿瘤的分化",
+      "source_docx_paragraph": 67,
+      "source_docx_text": "*differentiation 肿瘤的分化",
+      "note": ""
+    },
+    {
+      "id": "05-04",
+      "chapter": "肿瘤",
+      "english": "invasion",
+      "chinese": "侵袭",
+      "source_docx_paragraph": 64,
+      "source_docx_text": "*invasion 侵袭",
+      "note": ""
+    },
+    {
+      "id": "05-05",
+      "chapter": "肿瘤",
+      "english": "metastasis",
+      "chinese": "转移",
+      "source_docx_paragraph": 68,
+      "source_docx_text": "*metastasis 转移",
+      "note": ""
+    },
+    {
+      "id": "05-06",
+      "chapter": "肿瘤",
+      "english": "precancerous lesion",
+      "chinese": "癌前病变",
+      "source_docx_paragraph": 69,
+      "source_docx_text": "*precancerous lesion 癌前病变 *carcinoma in situ 原位癌",
+      "note": ""
+    },
+    {
+      "id": "05-07",
+      "chapter": "肿瘤",
+      "english": "carcinoma in situ",
+      "chinese": "原位癌",
+      "source_docx_paragraph": 69,
+      "source_docx_text": "*precancerous lesion 癌前病变 *carcinoma in situ 原位癌",
+      "note": ""
+    },
+    {
+      "id": "06-01",
+      "chapter": "心血管系统疾病",
+      "english": "atherosclerosis",
+      "chinese": "动脉粥样硬化",
+      "source_docx_paragraph": 75,
+      "source_docx_text": "*atherosclerosis 动脉粥样硬化",
+      "note": ""
+    },
+    {
+      "id": "06-02",
+      "chapter": "心血管系统疾病",
+      "english": "Aschoff body",
+      "chinese": "阿少夫小体",
+      "source_docx_paragraph": 76,
+      "source_docx_text": "*Aschoff body 阿少夫小体",
+      "note": ""
+    },
+    {
+      "id": "06-03",
+      "chapter": "心血管系统疾病",
+      "english": "cor villosum",
+      "chinese": "绒毛心",
+      "source_docx_paragraph": 85,
+      "source_docx_text": "*cor villosum 绒毛心",
+      "note": ""
+    },
+    {
+      "id": "06-04",
+      "chapter": "心血管系统疾病",
+      "english": "myocardial infarction",
+      "chinese": "心肌梗死",
+      "source_docx_paragraph": 86,
+      "source_docx_text": "*myocardial infarction 心肌梗死",
+      "note": ""
+    },
+    {
+      "id": "07-01",
+      "chapter": "呼吸系统疾病",
+      "english": "pulmonary carnification",
+      "chinese": "肺肉质变",
+      "source_docx_paragraph": 79,
+      "source_docx_text": "*pulmonary carnification 肺肉质变",
+      "note": ""
+    },
+    {
+      "id": "07-02",
+      "chapter": "呼吸系统疾病",
+      "english": "Primary complex",
+      "chinese": "原发复合征",
+      "source_docx_paragraph": 92,
+      "source_docx_text": "*Primary complex 原发复合征",
+      "note": ""
+    },
+    {
+      "id": "07-03",
+      "chapter": "呼吸系统疾病",
+      "english": "tuberculoma",
+      "chinese": "结核球",
+      "source_docx_paragraph": 80,
+      "source_docx_text": "*tuberculoma 结核球",
+      "note": ""
+    },
+    {
+      "id": "08-01",
+      "chapter": "消化系统疾病",
+      "english": "peptic ulcer",
+      "chinese": "消化性溃疡",
+      "source_docx_paragraph": 96,
+      "source_docx_text": "*peptic ulcer消化性溃疡",
+      "note": ""
+    },
+    {
+      "id": "08-02",
+      "chapter": "消化系统疾病",
+      "english": "spotty necrosis",
+      "chinese": "点状坏死",
+      "source_docx_paragraph": 97,
+      "source_docx_text": "*spotty necrosis 点状坏死",
+      "note": ""
+    },
+    {
+      "id": "08-03",
+      "chapter": "消化系统疾病",
+      "english": "bridging necrosis",
+      "chinese": "桥接坏死",
+      "source_docx_paragraph": 98,
+      "source_docx_text": "*bridging necrosis 桥接坏死",
+      "note": ""
+    },
+    {
+      "id": "08-04",
+      "chapter": "消化系统疾病",
+      "english": "ballooning degeneration",
+      "chinese": "气球样变",
+      "source_docx_paragraph": 101,
+      "source_docx_text": "*ballooning degeneration 气球样变",
+      "note": ""
+    },
+    {
+      "id": "08-05",
+      "chapter": "消化系统疾病",
+      "english": "piecemeal necrosis",
+      "chinese": "碎片状坏死",
+      "source_docx_paragraph": 102,
+      "source_docx_text": "*piecemeal necrosis 碎片状坏死",
+      "note": ""
+    },
+    {
+      "id": "08-06",
+      "chapter": "消化系统疾病",
+      "english": "liver cirrhosis",
+      "chinese": "肝硬化",
+      "source_docx_paragraph": 99,
+      "source_docx_text": "*liver cirrhosis 肝硬化",
+      "note": ""
+    },
+    {
+      "id": "08-07",
+      "chapter": "消化系统疾病",
+      "english": "pseudolobule",
+      "chinese": "假小叶",
+      "source_docx_paragraph": 103,
+      "source_docx_text": "*pseudolobule 假小叶",
+      "note": ""
+    },
+    {
+      "id": "09-01",
+      "chapter": "泌尿系统疾病",
+      "english": "acute nephritic syndrome",
+      "chinese": "急性肾炎综合征",
+      "source_docx_paragraph": 107,
+      "source_docx_text": "*acute nephritic syndrome 急性肾炎综合症",
+      "note": "原文“综合症”，规范医学名词写作“综合征”"
+    },
+    {
+      "id": "09-02",
+      "chapter": "泌尿系统疾病",
+      "english": "nephrotic syndrome",
+      "chinese": "肾病综合征",
+      "source_docx_paragraph": 108,
+      "source_docx_text": "*nephrotic syndrome 肾病综合症",
+      "note": "原文“综合症”，规范医学名词写作“综合征”"
+    },
+    {
+      "id": "09-03",
+      "chapter": "泌尿系统疾病",
+      "english": "chronic nephritic syndrome",
+      "chinese": "慢性肾炎综合征",
+      "source_docx_paragraph": 109,
+      "source_docx_text": "*chronic nephritic syndrome 慢性肾炎综合症",
+      "note": "原文“综合症”，规范医学名词写作“综合征”"
+    },
+    {
+      "id": "09-04",
+      "chapter": "泌尿系统疾病",
+      "english": "crescent",
+      "chinese": "新月体",
+      "source_docx_paragraph": 110,
+      "source_docx_text": "*crescent 新月体",
+      "note": ""
+    },
+    {
+      "id": "10-01",
+      "chapter": "神经系统疾病",
+      "english": "satellitosis",
+      "chinese": "卫星现象",
+      "source_docx_paragraph": 113,
+      "source_docx_text": "*satellitosis 卫星现象",
+      "note": ""
+    },
+    {
+      "id": "10-02",
+      "chapter": "神经系统疾病",
+      "english": "neuronophagia",
+      "chinese": "噬神经细胞现象",
+      "source_docx_paragraph": 114,
+      "source_docx_text": "*neuronophagia 噬神经细胞现象",
+      "note": ""
+    },
+    {
+      "id": "11-01",
+      "chapter": "感染性疾病",
+      "english": "typhoid granuloma / typhoid nodule",
+      "chinese": "伤寒肉芽肿/伤寒小结",
+      "source_docx_paragraph": 117,
+      "source_docx_text": "*typhoid granuloma 伤寒肉芽肿/typhoid nodule 伤寒小结",
+      "note": ""
+    },
+    {
+      "id": "11-02",
+      "chapter": "感染性疾病",
+      "english": "pseudotubercle",
+      "chinese": "假结核结节",
+      "source_docx_paragraph": 118,
+      "source_docx_text": "*pseudotubercle 假结核结节",
+      "note": ""
+    }
+  ]
+}

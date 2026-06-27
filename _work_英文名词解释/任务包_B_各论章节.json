@@ -1,0 +1,219 @@
+{
+  "scope": "B_各论章节",
+  "chapters": [
+    "呼吸系统疾病",
+    "心血管系统疾病",
+    "感染性疾病",
+    "泌尿系统疾病",
+    "消化系统疾病",
+    "神经系统疾病"
+  ],
+  "terms": [
+    {
+      "id": "06-01",
+      "chapter": "心血管系统疾病",
+      "english": "atherosclerosis",
+      "chinese": "动脉粥样硬化",
+      "source_docx_paragraph": 75,
+      "source_docx_text": "*atherosclerosis 动脉粥样硬化",
+      "note": ""
+    },
+    {
+      "id": "06-02",
+      "chapter": "心血管系统疾病",
+      "english": "Aschoff body",
+      "chinese": "阿少夫小体",
+      "source_docx_paragraph": 76,
+      "source_docx_text": "*Aschoff body 阿少夫小体",
+      "note": ""
+    },
+    {
+      "id": "06-03",
+      "chapter": "心血管系统疾病",
+      "english": "cor villosum",
+      "chinese": "绒毛心",
+      "source_docx_paragraph": 85,
+      "source_docx_text": "*cor villosum 绒毛心",
+      "note": ""
+    },
+    {
+      "id": "06-04",
+      "chapter": "心血管系统疾病",
+      "english": "myocardial infarction",
+      "chinese": "心肌梗死",
+      "source_docx_paragraph": 86,
+      "source_docx_text": "*myocardial infarction 心肌梗死",
+      "note": ""
+    },
+    {
+      "id": "07-01",
+      "chapter": "呼吸系统疾病",
+      "english": "pulmonary carnification",
+      "chinese": "肺肉质变",
+      "source_docx_paragraph": 79,
+      "source_docx_text": "*pulmonary carnification 肺肉质变",
+      "note": ""
+    },
+    {
+      "id": "07-02",
+      "chapter": "呼吸系统疾病",
+      "english": "Primary complex",
+      "chinese": "原发复合征",
+      "source_docx_paragraph": 92,
+      "source_docx_text": "*Primary complex 原发复合征",
+      "note": ""
+    },
+    {
+      "id": "07-03",
+      "chapter": "呼吸系统疾病",
+      "english": "tuberculoma",
+      "chinese": "结核球",
+      "source_docx_paragraph": 80,
+      "source_docx_text": "*tuberculoma 结核球",
+      "note": ""
+    },
+    {
+      "id": "08-01",
+      "chapter": "消化系统疾病",
+      "english": "peptic ulcer",
+      "chinese": "消化性溃疡",
+      "source_docx_paragraph": 96,
+      "source_docx_text": "*peptic ulcer消化性溃疡",
+      "note": ""
+    },
+    {
+      "id": "08-02",
+      "chapter": "消化系统疾病",
+      "english": "spotty necrosis",
+      "chinese": "点状坏死",
+      "source_docx_paragraph": 97,
+      "source_docx_text": "*spotty necrosis 点状坏死",
+      "note": ""
+    },
+    {
+      "id": "08-03",
+      "chapter": "消化系统疾病",
+      "english": "bridging necrosis",
+      "chinese": "桥接坏死",
+      "source_docx_paragraph": 98,
+      "source_docx_text": "*bridging necrosis 桥接坏死",
+      "note": ""
+    },
+    {
+      "id": "08-04",
+      "chapter": "消化系统疾病",
+      "english": "ballooning degeneration",
+      "chinese": "气球样变",
+      "source_docx_paragraph": 101,
+      "source_docx_text": "*ballooning degeneration 气球样变",
+      "note": ""
+    },
+    {
+      "id": "08-05",
+      "chapter": "消化系统疾病",
+      "english": "piecemeal necrosis",
+      "chinese": "碎片状坏死",
+      "source_docx_paragraph": 102,
+      "source_docx_text": "*piecemeal necrosis 碎片状坏死",
+      "note": ""
+    },
+    {
+      "id": "08-06",
+      "chapter": "消化系统疾病",
+      "english": "liver cirrhosis",
+      "chinese": "肝硬化",
+      "source_docx_paragraph": 99,
+      "source_docx_text": "*liver cirrhosis 肝硬化",
+      "note": ""
+    },
+    {
+      "id": "08-07",
+      "chapter": "消化系统疾病",
+      "english": "pseudolobule",
+      "chinese": "假小叶",
+      "source_docx_paragraph": 103,
+      "source_docx_text": "*pseudolobule 假小叶",
+      "note": ""
+    },
+    {
+      "id": "09-01",
+      "chapter": "泌尿系统疾病",
+      "english": "acute nephritic syndrome",
+      "chinese": "急性肾炎综合征",
+      "source_docx_paragraph": 107,
+      "source_docx_text": "*acute nephritic syndrome 急性肾炎综合症",
+      "note": "原文“综合症”，规范医学名词写作“综合征”"
+    },
+    {
+      "id": "09-02",
+      "chapter": "泌尿系统疾病",
+      "english": "nephrotic syndrome",
+      "chinese": "肾病综合征",
+      "source_docx_paragraph": 108,
+      "source_docx_text": "*nephrotic syndrome 肾病综合症",
+      "note": "原文“综合症”，规范医学名词写作“综合征”"
+    },
+    {
+      "id": "09-03",
+      "chapter": "泌尿系统疾病",
+      "english": "chronic nephritic syndrome",
+      "chinese": "慢性肾炎综合征",
+      "source_docx_paragraph": 109,
+      "source_docx_text": "*chronic nephritic syndrome 慢性肾炎综合症",
+      "note": "原文“综合症”，规范医学名词写作“综合征”"
+    },
+    {
+      "id": "09-04",
+      "chapter": "泌尿系统疾病",
+      "english": "crescent",
+      "chinese": "新月体",
+      "source_docx_paragraph": 110,
+      "source_docx_text": "*crescent 新月体",
+      "note": ""
+    },
+    {
+      "id": "10-01",
+      "chapter": "神经系统疾病",
+      "english": "satellitosis",
+      "chinese": "卫星现象",
+      "source_docx_paragraph": 113,
+      "source_docx_text": "*satellitosis 卫星现象",
+      "note": ""
+    },
+    {
+      "id": "10-02",
+      "chapter": "神经系统疾病",
+      "english": "neuronophagia",
+      "chinese": "噬神经细胞现象",
+      "source_docx_paragraph": 114,
+      "source_docx_text": "*neuronophagia 噬神经细胞现象",
+      "note": ""
+    },
+    {
+      "id": "11-01",
+      "chapter": "感染性疾病",
+      "english": "typhoid granuloma / typhoid nodule",
+      "chinese": "伤寒肉芽肿/伤寒小结",
+      "source_docx_paragraph": 117,
+      "source_docx_text": "*typhoid granuloma 伤寒肉芽肿/typhoid nodule 伤寒小结",
+      "note": ""
+    },
+    {
+      "id": "11-02",
+      "chapter": "感染性疾病",
+      "english": "pseudotubercle",
+      "chinese": "假结核结节",
+      "source_docx_paragraph": 118,
+      "source_docx_text": "*pseudotubercle 假结核结节",
+      "note": ""
+    }
+  ],
+  "required_sources": [
+    "E:\\病理学\\期末复习包_20260620\\00_资料提取\\slides_text.json",
+    "E:\\病理学\\期末复习包_20260620\\00_资料提取\\slides_text_summary.txt",
+    "E:\\病理学\\期末复习包_20260620\\01_分章节讲义",
+    "E:\\病理学\\期末复习包_20260620\\04_强化讲义",
+    "E:\\病理学\\期末复习包_20260620\\06_抢分复习包\\02_名词解释必背清单.md"
+  ],
+  "output_file": "E:\\病理学\\_work_英文名词解释\\生成草稿_B_各论章节.md"
+}
