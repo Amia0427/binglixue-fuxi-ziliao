@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> 本仓库的最终复习资料已整合迁移至统一仓库：**[Amia0427/medical-exam-review](https://github.com/Amia0427/medical-exam-review)**（对应目录：[$subpath](https://github.com/Amia0427/medical-exam-review/tree/main/pathology/notes)）。
+> 本仓库已归档为只读状态，仅作历史备份与原始素材留存。
+
+---
+
 # 病理学资料夹说明
 
 更新时间：2026-06-27 17:23
